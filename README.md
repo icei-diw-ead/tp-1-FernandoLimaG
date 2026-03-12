@@ -3,14 +3,12 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Fernando de Lima Gonçalves
+Matricula: 905004
 
 ## Tela de inspeção com navegador
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
-
-
+![Inspeção Network](images/Inspecao-Network.png)
 
 ## Orientações sobre Linguagem MarkDown
 
